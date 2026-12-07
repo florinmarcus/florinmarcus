@@ -8,7 +8,8 @@ I build agentic RAG, MCP servers and the evals that decide whether an AI system 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [building-regulations](https://github.com/florinmarcus/builders_lab) | AI assistant for UK building firms. **Live MCP servers on AWS London**, with a searchable library of UK building regulations (58,000 chunks, 197 sources), a 407-question eval set and an LLM judge | Python, MCP, pgvector, Bedrock, AWS |
+| [building_regulations](https://github.com/florinmarcus/building_regulations) | **Live MCP server on AWS London** that grounds AI answers for UK building firms in the official regulations: cited, dated, with clear limits. Hybrid search over 197 sources, a 407-question eval set and an LLM judge | Python, MCP, pgvector, Bedrock, AWS |
+| [builders_takeoff](https://github.com/florinmarcus/builders_takeoff) | Claude plugin that drafts quantity take-offs from building drawings for an estimator to check. Drafter and reviewer agents, every line sourced; covers 85% of a real estimator's lines on a held-back eval set | Python, Claude Code plugin, agents, evals |
 | [mortgage_assistant](https://github.com/florinmarcus/mortgage_assistant) | Assistant for a mortgage adviser on Gmail, Calendar and Docs; drafts but never sends, a second model checks every change | Claude Code, Google Workspace |
 
 ## How I work
