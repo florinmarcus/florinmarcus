@@ -1,16 +1,15 @@
-## Hi there 👋
+ # Florin Marcus
 
-<!--
-**florinmarcus/florinmarcus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lead AI engineer in London. 20 years building production software; the last two on AI systems in regulated financial services.
 
-Here are some ideas to get you started:
+I build agentic RAG, MCP servers and the evals that decide whether an AI system is ready for production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [building-regulations](https://github.com/florinmarcus/builders_lab) | AI assistant for UK building firms. **Live MCP servers on AWS London**, with a searchable library of UK building regulations (58,000 chunks, 197 sources), a 407-question eval set and an LLM judge | Python, MCP, pgvector, Bedrock, AWS |
+| [mortgage_assistant](https://github.com/florinmarcus/mortgage_assistant) | Assistant for a mortgage adviser on Gmail, Calendar and Docs; drafts but never sends, a second model checks every change | Claude Code, Google Workspace |
+
+## How I work
+Diagrams and decision records first, small steps, and evals before features.
