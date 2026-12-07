@@ -12,5 +12,9 @@ I build agentic RAG, MCP servers and the evals that decide whether an AI system 
 | [builders_takeoff](https://github.com/florinmarcus/builders_takeoff) | Claude plugin that drafts quantity take-offs from building drawings for an estimator to check. Drafter and reviewer agents, every line sourced; covers 85% of a real estimator's priced lines, scored by a blind LLM judge | Python, Claude Code plugin, agents, evals |
 | [mortgage_assistant](https://github.com/florinmarcus/mortgage_assistant) | Assistant for a mortgage adviser on Gmail, Calendar and Docs; drafts but never sends, a second model checks every change | Claude Code, Google Workspace |
 
+## Writing
+
+- [The agent running my AI team kept ignoring me](https://www.linkedin.com/pulse/agent-running-my-ai-team-kept-ignoring-me-better-prompt-florin-marcus-s8dxe/) (LinkedIn article)
+
 ## How I work
 Diagrams and decision records first, small steps, and evals before features.
